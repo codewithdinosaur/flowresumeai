@@ -1,0 +1,5 @@
+{
+  "name": "FlowResume AI",
+  "description": "A modern, interactive resume builder with AI-powered content enhancement using Gemini models.",
+  "requestFramePermissions": []
+}
