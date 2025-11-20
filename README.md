@@ -1,4 +1,4 @@
-FlowResumeAI
+FlowResumeAI https://flowresumeai.vercel.app/
 
 FlowResumeAI is a fast, simple, and privacy-friendly AI-powered resume builder. It lets anyone create a professional resume instantly — no login, no sign-up, no data storage, and zero privacy risks.
 
